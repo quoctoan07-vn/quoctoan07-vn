@@ -69,6 +69,6 @@ Programming Languages
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" />
   </a>
 </p><div align="center">
-  <p><i>Explore. Understand. Build. Improve.</i></p>
+  <p><i>Hello world.</i></p>
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,100:3DDC84&amp;height=110&amp;section=footer&amp;animation=twinkling" width="100%" alt="Footer" />
 </div>
