@@ -55,8 +55,6 @@ Programming Languages
   <img src="https://img.shields.io/badge/GDB%20%2F%20LLDB-Debugging-555555?style=for-the-badge" alt="GDB and LLDB" />
   <img src="https://img.shields.io/badge/Burp%20Suite-Web%20Security-FF6633?style=for-the-badge&amp;logo=burpsuite&amp;logoColor=white" alt="Burp Suite" />
   <img src="https://img.shields.io/badge/Wireshark-Network%20Analysis-1679A7?style=for-the-badge&amp;logo=wireshark&amp;logoColor=white" alt="Wireshark" />
-</p>Additional technologies: APKTool, JEB, ADB, ARM64 Assembly, ELF, JNI, Magisk, KernelSU, CMake, and Linux.
-## GitHub Statistics
 </div><p align="center">
   <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=quoctoan07-vn&amp;theme=dark&amp;hide_border=true&amp;background=0D1117&amp;ring=3DDC84&amp;fire=3DDC84&amp;currStreakLabel=3DDC84" alt="GitHub contribution streak" />
 </p>Connect With Me
