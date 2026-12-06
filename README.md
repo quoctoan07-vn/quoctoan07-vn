@@ -56,10 +56,25 @@ Programming Languages
   <img src="https://img.shields.io/badge/Burp%20Suite-Web%20Security-FF6633?style=for-the-badge&amp;logo=burpsuite&amp;logoColor=white" alt="Burp Suite" />
   <img src="https://img.shields.io/badge/Wireshark-Network%20Analysis-1679A7?style=for-the-badge&amp;logo=wireshark&amp;logoColor=white" alt="Wireshark" />
 </p>Additional technologies: APKTool, JEB, ADB, ARM64 Assembly, ELF, JNI, Magisk, KernelSU, CMake, and Linux.
-GitHub Statistics
+## GitHub Statistics
+
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=quoctoan07-vn&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark&amp;title_color=3DDC84&amp;icon_color=3DDC84&amp;text_color=E6EDF3&amp;bg_color=0D1117" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=quoctoan07-vn&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark&amp;title_color=3DDC84&amp;text_color=E6EDF3&amp;bg_color=0D1117" alt="Most used languages" />
+  <a href="https://github.com/quoctoan07-vn">
+    <img
+      height="180"
+      src="https://github-readme-stats.vercel.app/api?username=quoctoan07-vn&show_icons=true&hide_border=true&theme=github_dark&title_color=3DDC84&icon_color=3DDC84&text_color=E6EDF3&bg_color=0D1117"
+      alt="GitHub Stats"
+    />
+  </a>
+
+  <a href="https://github.com/quoctoan07-vn">
+    <img
+      height="180"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=quoctoan07-vn&layout=compact&hide_border=true&theme=github_dark&title_color=3DDC84&text_color=E6EDF3&bg_color=0D1117"
+      alt="Top Languages"
+    />
+  </a>
+</div>
 </div><p align="center">
   <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=quoctoan07-vn&amp;theme=dark&amp;hide_border=true&amp;background=0D1117&amp;ring=3DDC84&amp;fire=3DDC84&amp;currStreakLabel=3DDC84" alt="GitHub contribution streak" />
 </p>Connect With Me
