@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84,100:0D1117&height=200&section=header&text=Nong%20Quoc%20Toan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Security%20Researcher%20%7C%20Developer&descAlignY=55&descSize=18" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84,100:0D1117&height=200&section=header&text=Nong%20Quoc%20Toan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Android%20Reverse%20Engineer%20%7C%20C%2B%2B%20NDK&descAlignY=55&descSize=18" width="100%"/>
 </div>
 
 <div align="center">
   <a href="https://github.com/quoctoan07-vn">
-    <img src="https://readme-typing-svg.demolab.com/?lines=Android+Security+Researcher;Native+C%2B%2B+%2F+NDK+Developer;Reverse+Engineering+%26+Frida+Instrumentation;Building+secure+mobile+systems&font=Fira+Code&center=true&width=550&height=45&color=3DDC84&vCenter=true&size=18&pause=1500" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com/?lines=Android+Reverse+Engineer;C%2FC%2B%2B+(NDK)+Developer;Frida+Hooking+%26+ARM64+Analysis;Mobile+App+Pentesting&font=Fira+Code&center=true&width=550&height=45&color=3DDC84&vCenter=true&size=18&pause=1500" alt="Typing SVG"/>
   </a>
 </div>
 
@@ -28,8 +28,8 @@
 
 ```yaml
 name:      "Nong Quoc Toan"
-role:      "Security Researcher & Developer"
-focus:     ["Reverse Engineering", "Native Development", "Mobile App Security", "Website Designer"]
+role:      "Android Reverse Engineer & Mobile Security"
+focus:     ["Reverse Engineering", "Android NDK (C++)", "Frida / Dynamic Analysis", "Web & Backend"]
 contact:   "See below"
 ```
 
