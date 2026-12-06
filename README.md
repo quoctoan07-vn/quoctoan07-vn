@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:3DDC84,100:0D1117&amp;height=200&amp;section=header&amp;text=Nong%20Quoc%20Toan&amp;fontSize=46&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=Android%20Reverse%20Engineer%20%7C%20Full-Stack%20Web%20Developer&amp;descAlignY=56&amp;descSize=16" width="100%" alt="Nong Quoc Toan profile header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:3DDC84,100:0D1117&amp;height=200&amp;section=header&amp;text=Nong%20Quoc%20Toan&amp;fontSize=46&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=Reverse%20Engineer%20%7C%20Full-Stack%20Web%20Developer&amp;descAlignY=56&amp;descSize=16" width="100%" alt="Nong Quoc Toan profile header" />
 </div><div align="center">
   <a href="https://github.com/quoctoan07-vn">
     <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=17&amp;duration=3000&amp;pause=1000&amp;color=3DDC84&amp;center=true&amp;vCenter=true&amp;width=750&amp;height=50&amp;lines=Android+Reverse+Engineer;Frontend+%26+Backend+Web+Developer;C%2FC%2B%2B+%26+Android+NDK;Frida+Hooking+%26+ARM64+Analysis;Building+Web+Applications" alt="Typing introduction" />
